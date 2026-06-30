@@ -70,20 +70,7 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [
-        [
-          "clearance|105498651|78537772|847640c8-ce4c-46b3-b1be-437d11242ce1|f1e2cad4-49fc-448d-b787-bf497543130c",
-          ""
-        ],
-        [
-          "clearance|91657409|77668278|e104d8b0-dd79-42ef-831a-5e1a5824877b|f1e2cad4-49fc-448d-b787-bf497543130c",
-          ""
-        ],
-        [
-          "copper_edge_clearance|110215209|71496305|3c8af051-aafc-42d2-a8bb-2172c233995b|f1e2cad4-49fc-448d-b787-bf497543130c",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -674,7 +661,7 @@
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
-    "used_designators": "",
+    "used_designators": "D7",
     "variants": []
   },
   "sheets": [
