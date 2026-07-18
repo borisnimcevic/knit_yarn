@@ -67,11 +67,11 @@ Build photos, in order, from [`assembly-photos/`](./assembly-photos/):
 
 5. ![single-color LED orientation](./assembly-photos/5-single-color-LED-orientation.jpg)
 
-   **Single-color LEDs** — place **face down** (they shine into the PCB, not away from it). The green mark on the LED is the cathode; align it with the white edge on the footprint.
+   **Single-color LEDs** — place **face down** (they shine into the PCB, not away from it). The green mark on the LED points in the direction of current flow; orient the LED so it points toward the white-boxed side of the footprint.
 
 6. ![blinky LED orientation](./assembly-photos/6-blinky-LED-orientation.jpg)
 
-   **RGB "blinky" LEDs** — same face-down placement; match the triangle mark on the LED to the marker on the footprint.
+   **RGB "blinky" LEDs** — same face-down placement; the arrow mark on the LED should also point toward the white-edge side of the footprint.
 
 7. ![battery holder soldered](./assembly-photos/7-battery-solder-blob.jpg)
 
