@@ -47,16 +47,43 @@ Upload the zip directly to your PCB fab (JLCPCB, PCBWay, etc.).
 
 ## Assembly
 
-![instructions](./images/instructions.png)
+Build photos, in order, from [`assembly-photos/`](./assembly-photos/):
 
-1. **Resistors** — solder all 6 first (they're the lowest-profile component)
-2. **LEDs** — place them **face down** (they shine into the PCB, not away from it)
-   - The green mark on the LED points to the cathode, which aligns with the white edge on the footprint
+1. ![kit contents](./assembly-photos/1-content.jpg)
 
-   ![led orientation](./images/led-orientation.png)
+   **Kit contents** — CR2032 cell, brooch pin (needle + catch), the badge PCB, and the SMD strips: single-color LEDs, RGB "blinky" LEDs, and 6 resistors.
 
-3. **Battery holder** — battery inserts from the back
-4. **Brooch pin** — two-part assembly; use enough solder on both pads or the tension from clipping it may pop it loose
+2. ![tinning the pads](./assembly-photos/2-solder-bob.jpg)
+
+   **Tin the pads** — flow a small blob of solder onto each pad before placing components; makes reflowing with the iron much easier.
+
+3. ![first resistor placed](./assembly-photos/3-resistor-added.jpg)
+
+   **Place a resistor** — 0805, no polarity. Tack one end down, then solder the other.
+
+4. ![all resistors placed](./assembly-photos/4-all-resistors-added.jpg)
+
+   **All 6 resistors placed** — solder these first since they're the lowest-profile component.
+
+5. ![single-color LED orientation](./assembly-photos/5-single-color-LED-orientation.jpg)
+
+   **Single-color LEDs** — place **face down** (they shine into the PCB, not away from it). The green mark on the LED is the cathode; align it with the white edge on the footprint.
+
+6. ![blinky LED orientation](./assembly-photos/6-blinky-LED-orientation.jpg)
+
+   **RGB "blinky" LEDs** — same face-down placement; match the triangle mark on the LED to the marker on the footprint.
+
+7. ![battery holder soldered](./assembly-photos/7-battery-solder-blob.jpg)
+
+   **Battery holder** — solder the CR2032 holder's tabs to the two large pads; the cell inserts from the back.
+
+8. ![brooch pin catch added](./assembly-photos/8-battery-pin-added.jpg)
+
+   **Brooch pin, part 1** — solder the catch in place.
+
+9. ![brooch pin needle added](./assembly-photos/9-full-pin-added.jpg)
+
+   **Brooch pin, part 2** — thread and solder the needle. Use enough solder on both pads or the tension from clipping it may pop it loose.
 
 ---
 

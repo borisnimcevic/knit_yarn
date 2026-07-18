@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "r0.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -658,16 +658,16 @@
       {
         "filename": "knit_yarn_badge_v4_rgb.kicad_sch",
         "name": "knit_yarn_badge_v4_rgb",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "3c87448c-fe54-4cb9-8063-41ec64699176"
       }
     ],
-    "used_designators": "D7",
+    "used_designators": "D_RGB1,D7",
     "variants": []
   },
   "sheets": [
     [
       "3c87448c-fe54-4cb9-8063-41ec64699176",
-      "Root"
+      "knit_yarn_badge_v4_rgb"
     ]
   ],
   "text_variables": {},
