@@ -661,7 +661,7 @@
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
-    "used_designators": "D_RGB1-2,D7",
+    "used_designators": "BT2,D_RGB1-2,D7",
     "variants": []
   },
   "sheets": [
