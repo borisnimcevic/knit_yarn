@@ -98,3 +98,6 @@ knit_yarn_badge_v1/gerber*.zip
 knit_yarn_badge_v2/gerber*.zip
 knit_yarn_badge_v3/gerber*.zip
 knit_yarn_SAO/gerber*.zip
+
+# Local media (photos/videos)
+/media/
