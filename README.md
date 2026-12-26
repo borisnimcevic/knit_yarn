@@ -4,7 +4,7 @@ A round PCB badge shaped like a ball of yarn with knitting needles. Six LEDs shi
 
 ![assembled badge](./images/assembled-lit.jpg)
 
-Designed in KiCad. Three badge variants and one SAO variant are included.
+Designed in KiCad.
 
 ---
 
