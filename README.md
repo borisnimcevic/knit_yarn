@@ -28,8 +28,6 @@ Designed in KiCad. Three badge variants and one SAO variant are included.
 | BT1 | CR2032 coin cell holder | THT | 1 |
 | SW1 | Brooch pin / SPST switch | custom | 1 |
 
-> **Note:** Resistor values depend on your LED choice. For a standard 2V LED with a 3V CR2032 at ~10 mA per LED: R = (3V − 2V) / 10 mA = **100 Ω**.
-
 ---
 
 ## Ordering
