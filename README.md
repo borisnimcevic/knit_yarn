@@ -2,7 +2,7 @@
 
 A round PCB badge shaped like a ball of yarn with knitting needles. Six LEDs shine through the board face-down, lighting up the design from behind. Powered by a CR2032 coin cell; the brooch pin doubles as the power switch.
 
-![assembled badge](./images/assembly.jpeg)
+![assembled badge](./images/assembled-lit.jpg)
 
 Designed in KiCad. Three badge variants and one SAO variant are included.
 
@@ -47,43 +47,37 @@ Upload the zip directly to your PCB fab (JLCPCB, PCBWay, etc.).
 
 ## Assembly
 
-Build photos, in order, from [`assembly-photos/`](./assembly-photos/):
+**In the package**
 
-1. ![kit contents](./assembly-photos/1-content.jpg)
+<img src="./assembly-photos/1-content.jpg" width="600" alt="Kit contents">
 
-   **Kit contents** — CR2032 cell, brooch pin (needle + catch), the badge PCB, and the SMD strips: single-color LEDs, RGB "blinky" LEDs, and 6 resistors.
+PCB · battery holder · CR2032 · 6 resistors · 6 LEDs (single-color + blinky) · brooch pin (catch + needle)
 
-2. ![tinning the pads](./assembly-photos/2-solder-bob.jpg)
+**1. Resistors** – tin one pad, slide the resistor in, solder the other side. Any direction.
 
-   **Tin the pads** — flow a small blob of solder onto each pad before placing components; makes reflowing with the iron much easier.
+<img src="./assembly-videos/1-resistors.webp" width="600" alt="Soldering a resistor">
 
-3. ![first resistor placed](./assembly-photos/3-resistor-added.jpg)
+**2. LEDs** – same way, but **face down**, with the green mark pointing to the closed end of the white box.
 
-   **Place a resistor** — 0805, no polarity. Tack one end down, then solder the other.
+<img src="./assembly-videos/2-leds.webp" width="600" alt="Soldering an LED">
 
-4. ![all resistors placed](./assembly-photos/4-all-resistors-added.jpg)
+| Single-color | Blinky |
+|:---:|:---:|
+| <img src="./assembly-photos/5-single-color-LED-orientation.jpg" width="290" alt="Single-color LED orientation"> | <img src="./assembly-photos/6-blinky-LED-orientation.jpg" width="290" alt="Blinky LED orientation"> |
 
-   **All 6 resistors placed** — solder these first since they're the lowest-profile component.
+**3. Battery holder** – tin one pad, attach the holder, solder the other side.
 
-5. ![single-color LED orientation](./assembly-photos/5-single-color-LED-orientation.jpg)
+<img src="./assembly-videos/3-battery-holder.webp" width="600" alt="Soldering the battery holder">
 
-   **Single-color LEDs** — place **face down** (they shine into the PCB, not away from it). The green mark on the LED points in the direction of current flow; orient the LED so it points toward the white-boxed side of the footprint.
+**4. Pin catch** – plenty of solder.
 
-6. ![blinky LED orientation](./assembly-photos/6-blinky-LED-orientation.jpg)
+<img src="./assembly-videos/4-pin-catch.webp" width="600" alt="Soldering the pin catch">
 
-   **RGB "blinky" LEDs** — same face-down placement; the arrow mark on the LED should also point toward the white-edge side of the footprint.
+**5. Pin needle** – same again. Don't bridge the two pads: the pin is the switch.
 
-7. ![battery holder soldered](./assembly-photos/7-battery-solder-blob.jpg)
+<img src="./assembly-videos/5-pin-needle.webp" width="600" alt="Soldering the pin needle">
 
-   **Battery holder** — solder the CR2032 holder's tabs to the two large pads; the cell inserts from the back.
-
-8. ![brooch pin catch added](./assembly-photos/8-battery-pin-added.jpg)
-
-   **Brooch pin, part 1** — solder the catch in place.
-
-9. ![brooch pin needle added](./assembly-photos/9-full-pin-added.jpg)
-
-   **Brooch pin, part 2** — thread and solder the needle. Use enough solder on both pads or the tension from clipping it may pop it loose.
+**6. Light it up** – battery in, **+** facing you. Close the pin to turn it on.
 
 ---
 
