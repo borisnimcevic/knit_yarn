@@ -8,41 +8,6 @@ Designed in KiCad. Three badge variants and one SAO variant are included.
 
 ---
 
-## Versions
-
-| Folder | Description |
-|--------|-------------|
-| `knit_yarn_badge_v1` | First prototype — through-hole battery holder |
-| `knit_yarn_badge_v2` | SMD redesign, improved layout |
-| `knit_yarn_badge_v3` | Current version — 0805 components, no vias |
-| `knit_yarn_SAO` | Simple Add-On variant with 2×2 header |
-
----
-
-## Bill of Materials (per badge)
-
-| Reference | Component | Package | Qty |
-|-----------|-----------|---------|-----|
-| D1–D6 | LED (any color) | 0805 | 6 |
-| R1–R6 | Resistor | 0805 | 6 |
-| BT1 | CR2032 coin cell holder | THT | 1 |
-| SW1 | Brooch pin / SPST switch | custom | 1 |
-
----
-
-## Ordering
-
-Ready-to-order Gerber zips are in the [`order/`](./order/) folder:
-
-- [`order/knit_yarn_badge_v1.zip`](./order/knit_yarn_badge_v1.zip)
-- [`order/knit_yarn_badge_v2.zip`](./order/knit_yarn_badge_v2.zip)
-- [`order/knit_yarn_badge_v3.zip`](./order/knit_yarn_badge_v3.zip) ← recommended
-- [`order/knit_yarn_SAO.zip`](./order/knit_yarn_SAO.zip)
-
-Upload the zip directly to your PCB fab (JLCPCB, PCBWay, etc.).
-
----
-
 ## Assembly
 
 **In the package**
@@ -76,6 +41,41 @@ PCB · battery holder · CR2032 · 6 resistors · 6 LEDs (single-color + blinky)
 <img src="./assembly-videos/5-pin-needle.webp" width="600" alt="Soldering the pin needle">
 
 **6. Light it up** – battery in, **+** facing you. Close the pin to turn it on.
+
+---
+
+## Versions
+
+| Folder | Description |
+|--------|-------------|
+| `knit_yarn_badge_v1` | First prototype — through-hole battery holder |
+| `knit_yarn_badge_v2` | SMD redesign, improved layout |
+| `knit_yarn_badge_v3` | Current version — 0805 components, no vias |
+| `knit_yarn_SAO` | Simple Add-On variant with 2×2 header |
+
+---
+
+## Bill of Materials (per badge)
+
+| Reference | Component | Package | Qty |
+|-----------|-----------|---------|-----|
+| D1–D6 | LED (any color) | 0805 | 6 |
+| R1–R6 | Resistor | 0805 | 6 |
+| BT1 | CR2032 coin cell holder | THT | 1 |
+| SW1 | Brooch pin / SPST switch | custom | 1 |
+
+---
+
+## Ordering
+
+Ready-to-order Gerber zips are in the [`order/`](./order/) folder:
+
+- [`order/knit_yarn_badge_v1.zip`](./order/knit_yarn_badge_v1.zip)
+- [`order/knit_yarn_badge_v2.zip`](./order/knit_yarn_badge_v2.zip)
+- [`order/knit_yarn_badge_v3.zip`](./order/knit_yarn_badge_v3.zip) ← recommended
+- [`order/knit_yarn_SAO.zip`](./order/knit_yarn_SAO.zip)
+
+Upload the zip directly to your PCB fab (JLCPCB, PCBWay, etc.).
 
 ---
 
