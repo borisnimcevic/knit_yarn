@@ -14,7 +14,7 @@ Designed in KiCad. Three badge variants and one SAO variant are included.
 
 <img src="./assembly-photos/1-content.jpg" width="600" alt="Kit contents">
 
-PCB · battery holder · CR2032 · 6 resistors · 6 LEDs (single-color + blinky) · brooch pin (catch + needle)
+PCB · battery holder · CR2032 · 6 resistors (1 kΩ) · 4 single-color LEDs · 2 self-blinking LEDs · brooch pin (catch + needle)
 
 **1. Resistors** – tin one pad, slide the resistor in, solder the other side. Any direction.
 
@@ -59,8 +59,8 @@ PCB · battery holder · CR2032 · 6 resistors · 6 LEDs (single-color + blinky)
 
 | Reference | Component | Package | Qty |
 |-----------|-----------|---------|-----|
-| D1–D6 | LED (any color) | 0805 | 6 |
-| R1–R6 | Resistor | 0805 | 6 |
+| D1–D6 | LED: 4 single-color + 2 self-blinking | 0805 | 6 |
+| R1–R6 | Resistor, 1 kΩ | 0805 | 6 |
 | BT1 | CR2032 coin cell holder | THT | 1 |
 | SW1 | Brooch pin / SPST switch | custom | 1 |
 
