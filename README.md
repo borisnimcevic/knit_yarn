@@ -32,6 +32,9 @@ PCB · battery holder · CR2032 · 6 resistors (1 kΩ) · 4 single-color LEDs ·
 
 <img src="./assembly-videos/3-battery-holder.webp" width="600" alt="Soldering the battery holder">
 
+> [!WARNING]
+> **Steps 4 and 5:** be extra careful not to let the brooch pin or its solder touch the LED next to it. That makes a short circuit.
+
 **4. Pin catch** – plenty of solder.
 
 <img src="./assembly-videos/4-pin-catch.webp" width="600" alt="Soldering the pin catch">
